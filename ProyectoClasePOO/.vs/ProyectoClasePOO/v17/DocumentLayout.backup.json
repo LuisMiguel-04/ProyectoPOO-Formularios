@@ -1,0 +1,196 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\proyectoclasepoo\\formularios\\frmmascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|solutionrelative:proyectoclasepoo\\formularios\\frmmascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\proyectoclasepoo\\formularios\\frmmascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|solutionrelative:proyectoclasepoo\\formularios\\frmmascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|c:\\users\\salas\\downloads\\proyectoclasepoo\\proyectoclasepoo\\formularios\\frmmascota.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|solutionrelative:proyectoclasepoo\\formularios\\frmmascota.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|c:\\users\\salas\\downloads\\proyectoclasepoo\\proyectoclasepoo\\formularios\\frmordencompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|solutionrelative:proyectoclasepoo\\formularios\\frmordencompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|c:\\users\\salas\\downloads\\proyectoclasepoo\\proyectoclasepoo\\formularios\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|solutionrelative:proyectoclasepoo\\formularios\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\proyectoclasepoo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|solutionrelative:proyectoclasepoo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|c:\\users\\salas\\downloads\\proyectoclasepoo\\proyectoclasepoo\\formularios\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|solutionrelative:proyectoclasepoo\\formularios\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|c:\\users\\salas\\downloads\\proyectoclasepoo\\proyectoclasepoo\\formularios\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|solutionrelative:proyectoclasepoo\\formularios\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|c:\\users\\salas\\downloads\\proyectoclasepoo\\proyectoclasepoo\\formularios\\frmingreso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|solutionrelative:proyectoclasepoo\\formularios\\frmingreso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\proyectoclasepoo\\clases\\cconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD2EEE79-12A1-4BD6-93C7-C2EC7EE71628}|ProyectoClasePOO\\ProyectoClasePOO.csproj|solutionrelative:proyectoclasepoo\\clases\\cconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Program.cs",
+              "RelativeDocumentMoniker": "ProyectoClasePOO\\Program.cs",
+              "ToolTip": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Program.cs",
+              "RelativeToolTip": "ProyectoClasePOO\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T15:07:29.975Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmMascota.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmMascota.Designer.cs",
+              "RelativeDocumentMoniker": "ProyectoClasePOO\\Formularios\\FrmMascota.Designer.cs",
+              "ToolTip": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmMascota.Designer.cs",
+              "RelativeToolTip": "ProyectoClasePOO\\Formularios\\FrmMascota.Designer.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAowJoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T14:48:17.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmProductos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmProductos.cs",
+              "RelativeDocumentMoniker": "ProyectoClasePOO\\Formularios\\FrmProductos.cs",
+              "ToolTip": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmProductos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ProyectoClasePOO\\Formularios\\FrmProductos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T14:30:19.47Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmMascota.cs",
+              "DocumentMoniker": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmMascota.cs",
+              "RelativeDocumentMoniker": "ProyectoClasePOO\\Formularios\\FrmMascota.cs",
+              "ToolTip": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmMascota.cs",
+              "RelativeToolTip": "ProyectoClasePOO\\Formularios\\FrmMascota.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAqwJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T14:29:24.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmOrdenCompra.cs",
+              "DocumentMoniker": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmOrdenCompra.cs",
+              "RelativeDocumentMoniker": "ProyectoClasePOO\\Formularios\\FrmOrdenCompra.cs",
+              "ToolTip": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmOrdenCompra.cs",
+              "RelativeToolTip": "ProyectoClasePOO\\Formularios\\FrmOrdenCompra.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAWwN4AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T14:25:15.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmMascota.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmMascota.cs",
+              "RelativeDocumentMoniker": "ProyectoClasePOO\\Formularios\\FrmMascota.cs",
+              "ToolTip": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmMascota.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ProyectoClasePOO\\Formularios\\FrmMascota.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T15:28:41.476Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmIngreso.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmIngreso.cs",
+              "RelativeDocumentMoniker": "ProyectoClasePOO\\Formularios\\FrmIngreso.cs",
+              "ToolTip": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmIngreso.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ProyectoClasePOO\\Formularios\\FrmIngreso.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T14:30:15.992Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmProductos.cs",
+              "DocumentMoniker": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmProductos.cs",
+              "RelativeDocumentMoniker": "ProyectoClasePOO\\Formularios\\FrmProductos.cs",
+              "ToolTip": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmProductos.cs",
+              "RelativeToolTip": "ProyectoClasePOO\\Formularios\\FrmProductos.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T14:30:21.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmCliente.cs",
+              "DocumentMoniker": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmCliente.cs",
+              "RelativeDocumentMoniker": "ProyectoClasePOO\\Formularios\\FrmCliente.cs",
+              "ToolTip": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Formularios\\FrmCliente.cs",
+              "RelativeToolTip": "ProyectoClasePOO\\Formularios\\FrmCliente.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAswOUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T14:35:12.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "cConexion.cs",
+              "DocumentMoniker": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Clases\\cConexion.cs",
+              "RelativeDocumentMoniker": "ProyectoClasePOO\\Clases\\cConexion.cs",
+              "ToolTip": "C:\\Users\\salas\\Downloads\\ProyectoClasePOO\\ProyectoClasePOO\\Clases\\cConexion.cs",
+              "RelativeToolTip": "ProyectoClasePOO\\Clases\\cConexion.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:32:48.068Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

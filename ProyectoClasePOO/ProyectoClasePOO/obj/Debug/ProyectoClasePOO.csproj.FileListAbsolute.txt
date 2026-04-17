@@ -1,0 +1,156 @@
+C:\Users\salas\Documents\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe.config
+C:\Users\salas\Documents\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe
+C:\Users\salas\Documents\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.pdb
+C:\Users\salas\Documents\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.AssemblyReference.cache
+C:\Users\salas\Documents\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.FrmCliente.resources
+C:\Users\salas\Documents\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Properties.Resources.resources
+C:\Users\salas\Documents\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.GenerateResource.cache
+C:\Users\salas\Documents\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.CoreCompileInputs.cache
+C:\Users\salas\Documents\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe
+C:\Users\salas\Documents\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.pdb
+C:\Users\salas\Documents\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe.config
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe.config
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.pdb
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.AssemblyReference.cache
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe.config
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.FrmCliente.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Properties.Resources.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.GenerateResource.cache
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.CoreCompileInputs.cache
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.pdb
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.AssemblyReference.cache
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe.config
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.FrmCliente.resources
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmProductos.resources
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Properties.Resources.resources
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.GenerateResource.cache
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.CoreCompileInputs.cache
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.pdb
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe.config
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.pdb
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmIngreso.resources
+C:\Users\andre\Downloads\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe.config
+C:\Users\andre\Downloads\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe
+C:\Users\andre\Downloads\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.pdb
+C:\Users\andre\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.AssemblyReference.cache
+C:\Users\andre\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.FrmCliente.resources
+C:\Users\andre\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmIngreso.resources
+C:\Users\andre\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmProductos.resources
+C:\Users\andre\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Properties.Resources.resources
+C:\Users\andre\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.GenerateResource.cache
+C:\Users\andre\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.CoreCompileInputs.cache
+C:\Users\andre\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe
+C:\Users\andre\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.pdb
+C:\Users\andre\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmVeterinario.resources
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe.config
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.pdb
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.AssemblyReference.cache
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.FrmCliente.resources
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmIngreso.resources
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmMascota.resources
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmProductos.resources
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmVeterinario.resources
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Properties.Resources.resources
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.GenerateResource.cache
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.CoreCompileInputs.cache
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe
+C:\Users\luism\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.pdb
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.AssemblyReference.cache
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe.config
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.pdb
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmOrdenCompra.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.FrmCliente.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmIngreso.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmMascota.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmProductos.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmVeterinario.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Properties.Resources.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.GenerateResource.cache
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.CoreCompileInputs.cache
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe.config
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe
+C:\Users\salas\Downloads\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.pdb
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.AssemblyReference.cache
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe.config
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.pdb
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe.config
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.pdb
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmOrdenCompra.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.FrmCliente.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmIngreso.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmMascota.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmProductos.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmVeterinario.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Properties.Resources.resources
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.GenerateResource.cache
+C:\Users\salas\Downloads\ProyectoClasePOO (1) (1)\ProyectoClasePOO (1)\ProyectoClasePOO (1)\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.CoreCompileInputs.cache
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmOrdenCompra.resources
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmMascota.resources
+C:\Users\salas\Downloads\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmVeterinario.resources
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe.config
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.pdb
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.AssemblyReference.cache
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmOrdenCompra.resources
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.FrmCliente.resources
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmIngreso.resources
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmMascota.resources
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmProductos.resources
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmVeterinario.resources
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Properties.Resources.resources
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.GenerateResource.cache
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.CoreCompileInputs.cache
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe
+C:\Users\luism\Downloads\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.pdb
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe.config
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.pdb
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.AssemblyReference.cache
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmOrdenCompra.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.FrmCliente.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmIngreso.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmMascota.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmProductos.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmVeterinario.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Properties.Resources.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.GenerateResource.cache
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.CoreCompileInputs.cache
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.pdb
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmCitas.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmInformeCitas.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmInformeMascota.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmInformeOrden.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmInformeProducto.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmInformeVeterinario.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmInformeIngreso.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe.config
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.exe
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\bin\Debug\ProyectoClasePOO.pdb
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.AssemblyReference.cache
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmCitas.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmInformeCitas.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmInformeMascota.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmInformeOrden.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmInformeProducto.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmInformeVeterinario.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmInformeIngreso.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmOrdenCompra.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.FrmCliente.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmIngreso.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmMascota.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmProductos.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Formularios.FrmVeterinario.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.Properties.Resources.resources
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.GenerateResource.cache
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.csproj.CoreCompileInputs.cache
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.exe
+C:\Users\luism\OneDrive\Documentos\IUE\POO\ProyectoClasePOO\ProyectoClasePOO\ProyectoClasePOO\obj\Debug\ProyectoClasePOO.pdb

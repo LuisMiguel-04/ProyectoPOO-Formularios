@@ -1,0 +1,167 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Data.SqlClient;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using ProyectoClasePOO.Clases;
+
+namespace ProyectoClasePOO.Formularios
+{
+	public partial class FrmCitas : Form
+	{
+		cConexion cn;
+		SqlCommand cmd;
+		int boton;
+
+		public FrmCitas()
+		{
+			InitializeComponent();
+			deshabilita();
+
+			this.chlHora.SelectedIndexChanged += new EventHandler(cargarVeterinarioDisponibles);
+			this.monthCalendar1.DateChanged += new DateRangeEventHandler(cargarVeterinarioDisponibles);
+		}
+
+	
+		private void cmbMascota_SelectedIndexChanged(object sender, EventArgs e)
+		{
+			
+		}
+		private void cargarVeterinarioDisponibles(object sender, EventArgs e)
+		{
+			CargarVeterinarioDisponiblesInternal();
+		}
+
+		private void cargarVeterinarioDisponibles(object sender, DateRangeEventArgs e)
+		{
+			CargarVeterinarioDisponiblesInternal();
+		}
+
+		// Shared implementation called by both overloads. Keep minimal and safe so it compiles.
+		private void CargarVeterinarioDisponiblesInternal()
+		{
+			// TODO: implementar la carga real de veterinarios disponibles.
+			// Mantener método vacío evita el error de referencia y permite conectar ambos eventos.
+		}
+		void buscarCita(string cedula)
+		{
+			
+		}
+
+		private void txtCedula_Leave(object sender, EventArgs e)
+		{
+			if(string.IsNullOrEmpty(txtCedula.Text)) return;
+			try 
+			{
+				cmd = new SqlCommand("SELECT nombre FROM tblCLiente WHERE Cedula = '" + txtCedula.Text + "'", cn.AbrirConexion());
+				var nombre = cmd.ExecuteScalar();
+
+				if (nombre != null)
+				{
+					txtNombre.Text = nombre.ToString();
+
+					SqlDataAdapter daM = new SqlDataAdapter("SELECT idMascota, nombreMascota FROM tblMascota WHERE cedula = '" + txtCedula.Text + "'", cn.AbrirConexion());
+					DataTable dtM = new DataTable();
+					daM.Fill(dtM);
+					cmbMascota.DataSource = dtM;
+					cmbMascota.DisplayMember = "nombreMascota";
+					cmbMascota.ValueMember = "idMascota";
+
+					if(boton == 2) 
+					{
+						SqlDataAdapter dac = new SqlDataAdapter("SELECT TOP 1 * FROM tblCitas WHERE Cedula = '" + txtCedula.Text + "' ORDER BY idCita DESC", cn.AbrirConexion());
+						DataTable dtC = new DataTable();
+						dac.Fill(dtC);
+
+						if(dtC.Rows.Count > 0)
+						{
+							habilita();
+							btnGuardar.Visible = true;
+							cmbMascota.SelectedValue = dtC.Rows[0]["idMascota"];
+							monthCalendar1.SetDate(Convert.ToDateTime(dtC.Rows[0]["FechaCita"]));
+							chlHora.SelectedItem = dtC.Rows[0]["HoraCita"].ToString();
+						}
+					}
+				}
+				else
+				{
+					MessageBox.Show("Cedula no encontrada");
+				}
+			}
+			catch (Exception ex) {MessageBox.Show("Error: "+ ex.Message); }
+			finally { cn.CerrarConexion(); }
+		}
+
+		void habilita()
+		{
+			txtCedula.Enabled = true;
+			cmbMascota.Enabled = true;
+			monthCalendar1.Enabled = true;
+			chlHora.Enabled = true;
+			cmbDisponibilidad.Enabled = true;
+		}
+
+		void deshabilita()
+		{
+			txtCedula.Enabled = false;
+			cmbMascota.Enabled = false;
+			monthCalendar1.Enabled = false;
+			chlHora.Enabled = false;
+			cmbDisponibilidad.Enabled = false;
+		}
+
+		private void btnIngreso_Click(object sender, EventArgs e)
+		{
+			boton = 1;
+			Limpiar();
+			habilita();
+			btnGuardar.Visible = false;
+			txtCedula.Focus();
+		}
+
+		private void btnModificacion_Click(object sender, EventArgs e)
+		{
+			boton = 1;
+			Limpiar();
+			habilita();
+			btnGuardar.Visible = false;
+			txtCedula.Focus();
+		}
+
+		private void btnConsulta_Click(object sender, EventArgs e)
+		{
+			boton = 2;
+			Limpiar();
+			txtCedula.Enabled = true;
+			btnGuardar.Visible = false;
+			txtCedula.Focus();
+		}
+
+		private void btnRetiro_Click(object sender, EventArgs e)
+		{
+			boton = 0;
+			Limpiar();
+			deshabilita();
+			txtCedula.Focus();
+		}
+
+		private void btnGuardar_Click(object sender, EventArgs e)
+		{
+			
+		}
+
+		void Limpiar()
+		{
+			txtCedula.Clear();
+			txtNombre.Clear();
+			cmbMascota.DataSource = null;
+			cmbDisponibilidad.DataSource = null;
+			chlHora.SelectedIndex = -1;
+		}
+	}
+}
